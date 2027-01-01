@@ -1,2 +1,2 @@
 101
-https://cdn.jsdelivr.net/gh/BOSEN1/esp32s3-ota-test@main/sketch_dec31a.ino.bin
+https://cdn.jsdelivr.net/gh/tank9678/esp32s3-ota-test@main/sketch_dec31a.ino.bin
